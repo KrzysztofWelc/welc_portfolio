@@ -57,6 +57,10 @@ Preview the production build:
 npm run preview
 ```
 
+## GitHub Pages deployment
+
+In the repository's **Settings → Pages**, select **GitHub Actions** as the build and deployment source. The deployment workflow runs on pushes to the default branch and can also be started manually.
+
 ## Formatting
 
 ```bash
