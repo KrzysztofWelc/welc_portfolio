@@ -1,0 +1,12 @@
+{
+  "title": "",
+  "language": "en",
+  "description": "A responsive, accessible portfolio website showcasing a frontend engineer's work, experience, and skills with clean design, dark mode support, and exemplary WCAG compliance.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

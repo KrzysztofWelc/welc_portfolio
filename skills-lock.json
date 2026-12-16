@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "wcag-22": {
+      "commit": "9c460e480dbbffbc87d8d23e48178937e6da44e5",
+      "computedHash": "c29005badf7237faed56a487601b8fea944d14b9f388a0e00ecfb33c216a24ed",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/wcag-2.2/SKILL.md",
+      "source": "Raze-Systems/wcag-ai-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
